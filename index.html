@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Smart Unmanager - 拡張機能</title>
+    <meta name="description" content="TikTokのフォローを自動て賢く整理するChrome拡張機能。相互フォローをスキップし、安全にアンフォローできます。">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow glow-cyan"></div>
+        <div class="glow glow-pink"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-brands fa-tiktok"></i> Smart Unfollow
+            </div>
+            <a href="https://github.com/Fuel226784/TikTok-Unfollow-tool" target="_blank" rel="noopener noreferrer"
+                class="nav-btn"><i class="fa-brands fa-github"></i> GitHubを開く</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <h1 class="hero-title">TikTokのフォロー整理<br><span class="text-gradient">自動でやってほしくない？</span></h1>
+            <p class="hero-subtitle">相互フォローを解除せずに、簡単に解除できるChrome拡張機能。</p>
+            <div class="hero-cta">
+                <a href="https://github.com/Fuel226784/TikTok-Unfollow-tool" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary glow-effect">
+                    <i class="fa-brands fa-github"></i> 今すぐダウンロード
+                </a>
+                <a href="#features" class="btn btn-secondary">機能を見る</a>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="hero-image-placeholder glass-panel">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="mockup-body">
+                        <h3>スマートアンフォロー実行中...</h3>
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+                        <p>✓ 相互フォローをスキップしました (user123)</p>
+                        <p>✓ アンフォロー成功 (test_user)</p>
+                        <p class="text-pink">制限防止のため一時休止中 (10s)...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">圧倒的な機能で、<span class="text-gradient">安全かつ効率的</span>に</h2>
+            <div class="features-grid">
+                <div class="feature-card glass-panel fade-in">
+                    <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>相互フォロースキップ</h3>
+                    <p>大切な繋がりを失う心配はありません。相互フォローのユーザーは自動でスキップし、片思いの相手だけを解除します。</p>
+                </div>
+                <div class="feature-card glass-panel fade-in">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>アカウント制限防止</h3>
+                    <p>短時間での大量操作によるTikTokの制限を防ぐため、人間らしい自然なランダムな待機時間を自動で挟みます。</p>
+                </div>
+                <div class="feature-card glass-panel fade-in">
+                    <div class="feature-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>リアルタイム進捗確認</h3>
+                    <p>現在何人を解除したか、誰をスキップしたかをポップアップ画面でリアルタイムに確認できます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-to-use" class="how-to-use">
+        <div class="container">
+            <h2 class="section-title">使い方 <span class="text-gradient">3ステップ</span></h2>
+            <div class="steps-container">
+                <div class="step glass-panel fade-in">
+                    <div class="step-number">1</div>
+                    <h3>ダウンロードと追加</h3>
+                    <p>GitHubからZIPをダウンロードし、Chrome拡張機能画面の「パッケージ化されていない拡張機能を読み込む」から追加します。</p>
+                </div>
+                <div class="step glass-panel fade-in">
+                    <div class="step-number">2</div>
+                    <h3>TikTokを開く</h3>
+                    <p>PC版TikTokの「フォロー中」一覧ページを開きます。</p>
+                </div>
+                <div class="step glass-panel fade-in">
+                    <div class="step-number">3</div>
+                    <h3>スタートをクリック</h3>
+                    <p>拡張機能のアイコンをクリックし、開始ボタンを押すだけ！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download" class="cta-section">
+        <div class="container">
+            <div class="cta-box glass-panel text-center fade-in">
+                <h2>今すぐフォローリストを整理しよう</h2>
+                <p>たった数クリックで、あなたのTikTokアカウントをクリーンに保つことができます。</p>
+                <a href="https://github.com/Fuel226784/TikTok-Unfollow-tool" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary btn-large glow-effect">
+                    <i class="fa-brands fa-github"></i> GitHubでツールを入手する
+                </a>
+                <p class="disclaimer">※リンク先の「Code」ボタンから「Download ZIP」を選んでダウンロードしてください。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <i class="fa-brands fa-tiktok"></i> Smart Unfollow
+            </div>
+            <p class="copyright">&copy; 2026 Smart Unfollow Extension - All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
